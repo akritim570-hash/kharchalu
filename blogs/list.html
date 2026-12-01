@@ -1,11 +1,284 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Kharchalu Blog</title>
+<meta name="description" content="Explore money management tips, budgeting guides, saving strategies and personal finance articles with Kharchalu.">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f8fafc;
+    color: #172033;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1150px;
+    margin: auto;
+    padding: 50px 20px;
+}
+
+/* Header */
+
+.blog-header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.blog-header .tag {
+    color: #16a36a;
+    font-weight: 700;
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.blog-header h1 {
+    font-size: 42px;
+    margin: 12px 0;
+    color: #142b24;
+}
+
+.blog-header p {
+    color: #64748b;
+    max-width: 600px;
+    margin: auto;
+    font-size: 16px;
+}
+
+/* Search */
+
+.search-box {
+    max-width: 550px;
+    margin: 30px auto;
+}
+
+.search-box input {
+    width: 100%;
+    padding: 15px 20px;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    font-size: 15px;
+    outline: none;
+}
+
+.search-box input:focus {
+    border-color: #16a36a;
+}
+
+/* Categories */
+
+.categories {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 40px;
+}
+
+.categories a {
+    text-decoration: none;
+    padding: 9px 18px;
+    border-radius: 30px;
+    background: white;
+    border: 1px solid #e2e8f0;
+    color: #475569;
+    font-size: 14px;
+}
+
+.categories a.active,
+.categories a:hover {
+    background: #16a36a;
+    color: white;
+    border-color: #16a36a;
+}
+
+/* Blog Grid */
+
+.blog-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.blog-card {
+    background: white;
+    border-radius: 14px;
+    overflow: hidden;
+    border: 1px solid #edf0f2;
+    transition: 0.3s;
+}
+
+.blog-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 30px rgba(0,0,0,0.07);
+}
+
+.blog-image {
+    width: 100%;
+    height: 215px;
+    object-fit: cover;
+    display: block;
+}
+
+.blog-content {
+    padding: 22px;
+}
+
+.blog-category {
+    display: inline-block;
+    font-size: 12px;
+    color: #128653;
+    background: #e9f8f0;
+    padding: 5px 11px;
+    border-radius: 20px;
+    font-weight: 600;
+}
+
+.blog-content h2 {
+    font-size: 20px;
+    line-height: 1.4;
+    margin: 14px 0 10px;
+    color: #172033;
+}
+
+.blog-content p {
+    font-size: 14px;
+    color: #64748b;
+    margin-bottom: 18px;
+}
+
+.blog-meta {
+    font-size: 12px;
+    color: #94a3b8;
+    margin-bottom: 16px;
+}
+
+.read-more {
+    color: #16a36a;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 14px;
+}
+
+.read-more:hover {
+    text-decoration: underline;
+}
+
+/* Pagination */
+
+.pagination {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 50px;
+}
+
+.pagination a {
+    padding: 10px 16px;
+    border-radius: 8px;
+    background: white;
+    border: 1px solid #e2e8f0;
+    text-decoration: none;
+    color: #334155;
+}
+
+.pagination a.active,
+.pagination a:hover {
+    background: #16a36a;
+    color: white;
+}
+
+/* Responsive */
+
+@media (max-width: 900px) {
+    .blog-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .container {
+        padding: 35px 15px;
+    }
+
+    .blog-header h1 {
+        font-size: 31px;
+    }
+
+    .blog-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .blog-image {
+        height: 230px;
+    }
+}
+</style>
 </head>
+
 <body>
-    <h1>List</h1>
+
+<main class="container">
+
+    <header class="blog-header">
+        <span class="tag">Kharchalu Blog</span>
+        <h1>Learn to Manage Your Money Better</h1>
+        <p>
+            Discover practical budgeting tips, saving strategies,
+            expense tracking guides and smarter ways to manage your money.
+        </p>
+    </header>
+
+    <!-- <div class="search-box">
+        <input type="search" placeholder="Search articles...">
+    </div> -->
+
+    <!-- <nav class="categories" aria-label="Blog categories">
+        <a href="#" class="active">All Articles</a>
+        <a href="#">Budgeting</a>
+        <a href="#">Saving Money</a>
+        <a href="#">Expense Tracking</a>
+        <a href="#">Personal Finance</a>
+    </nav> -->
+
+    <section class="blog-grid" aria-label="Latest blog articles">
+
+        <article class="blog-card">
+            <img class="blog-image"
+            src="https://www.kharchalu.com/blog_imgs/How%20to%20save%20money.png"
+            style="margin-top: 40px;""
+            alt="How to save money">
+
+            <div class="blog-content">
+                <span class="blog-category">Saving Money</span>
+                <h2>10 Simple Ways to Save Money Every Month</h2>
+                <p>Small changes in your daily spending habits can help you save more money.</p>
+                <div class="blog-meta">Dec 01, 2026</div>
+                <a href="#" class="read-more">Read Article</a>
+            </div>
+        </article>
+
+    </section>
+
+    <!-- <nav class="pagination" aria-label="Blog pagination">
+        <a href="#" class="active">1</a>
+        <a href="#">2</a>
+        <a href="#">3</a>
+        <a href="#">Next →</a>
+    </nav> -->
+
+</main>
+
 </body>
 </html>
